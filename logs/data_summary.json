@@ -1,0 +1,13 @@
+{
+  "total_images": 12472,
+  "n_tampered": 4981,
+  "n_authentic": 7491,
+  "train_size": 8730,
+  "val_size": 1871,
+  "test_size": 1871,
+  "mean_coverage_pct": 9.33272647857666,
+  "median_coverage_pct": 3.078395366668701,
+  "img_size": 448,
+  "splits_saved": true,
+  "registry_path": "/content/drive/MyDrive/Image_Forgery_Detection/Data/file_registry.csv"
+}

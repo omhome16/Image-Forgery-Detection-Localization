@@ -1,0 +1,33 @@
+# Datasets & Data Archives
+Data/
+*.zip
+*.tar.gz
+*.csv
+
+# Model Checkpoints & Pretrained Weights
+checkpoints/
+weights/
+*.pth
+*.pt
+*.onnx
+
+# Python & PyTorch Cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+
+# Jupyter & Google Colab
+.ipynb_checkpoints/
+.colab/
+
+# OS & IDE Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+
+docs/
+docs
